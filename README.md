@@ -8,8 +8,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=GamalTolan&label=Profile%20Views&color=9B4F96&style=for-the-badge" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/GamalTolan?label=Followers&style=for-the-badge&color=9B4F96&labelColor=1a1b27" alt="Followers"/>
+
 <img src="https://img.shields.io/badge/Focus-Backend%20Development-9B4F96?style=for-the-badge&labelColor=1a1b27" alt="Focus"/>
 
 </div>
