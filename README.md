@@ -133,24 +133,6 @@ turning complex problems into **clean solutions**.
 
 ---
 
-<h2 align="center">📌 Featured Projects</h2>
-
-<!-- Replace the repo names below with your own, or pin repos on your profile instead. -->
-
-<div align="center">
-
-<a href="https://github.com/GamalTolan/YOUR-REPO-1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=GamalTolan&repo=YOUR-REPO-1&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/GamalTolan/YOUR-REPO-2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=GamalTolan&repo=YOUR-REPO-2&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
-
----
-
-
 
 <h2 align="center">🌐 Let's Connect</h2>
 
