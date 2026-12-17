@@ -150,20 +150,7 @@ turning complex problems into **clean solutions**.
 
 ---
 
-<h2 align="center">📊 GitHub Stats</h2>
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=GamalTolan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GamalTolan&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=GamalTolan&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
 
 <h2 align="center">🌐 Let's Connect</h2>
 
