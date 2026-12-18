@@ -2,7 +2,7 @@
 
 <p align="center">🌿 &nbsp;☕ &nbsp;💻 &nbsp;📚 &nbsp;🌙</p>
 
-<h3 align="center"><i>.NET Backend Developer &nbsp;•&nbsp; 
+<h3 align="center"><i>.NET Backend Developer &nbsp;
 
 <p align="center">
   
