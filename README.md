@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Gamal%20Tolan&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=.NET%20Backend%20Developer%20%7C%20Software%20Engineer&descAlignY=58&descSize=18" width="100%"/>
-</div>
+
 
 <h1 align="center">Hi 👋, I'm Gamal Tolan</h1>
 <h3 align="center">A passionate .NET Backend Developer from Egypt</h3>
