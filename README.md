@@ -1,16 +1,12 @@
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Welcome-to%20my%20little%20corner%20of%20GitHub-D4A373?style=for-the-badge&labelColor=3A2E24" alt="Welcome"/>
-</p>
-
 <h1 align="center">Hi 👋, I'm Gamal Tolan</h1>
 
 <p align="center">🌿 &nbsp;☕ &nbsp;💻 &nbsp;📚 &nbsp;🌙</p>
 
-<h3 align="center"><i>.NET Backend Developer &nbsp;•&nbsp; Clean Architecture &nbsp;•&nbsp; CQRS</i></h3>
+<h3 align="center"><i>.NET Backend Developer &nbsp;•&nbsp; 
 
 <p align="center">
-  Grab a cup of something warm and make yourself at home ☕<br><br>
+  
   I'm a Computer Science student at the <b>Faculty of Computers and Information, Tanta University</b> 🇪🇬<br>
   I love turning messy problems into <b>calm, clean, scalable backend systems</b>,<br>
   built with <b>ASP.NET Core</b> and structured around <b>Clean Architecture</b>, <b>CQRS</b>, and <b>MediatR</b>.<br><br>
