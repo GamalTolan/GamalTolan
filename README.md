@@ -113,13 +113,3 @@
 
 <br/>
 
-<h3 align="left">Activity:</h3>
-
-![Gamal's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=GamalTolan&custom_title=Gamal's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=9B4F96&line=9B4F96&point=FFFFFF&area_color=9B4F96&title_color=FFFFFF&area=true&hide_border=true)
-
-<br/>
-
-<em><b>I love connecting with different people</b>, so if you want to say <b>hi, I'll be happy to meet you!</b> :)</em>
-
-<br><br>
-
