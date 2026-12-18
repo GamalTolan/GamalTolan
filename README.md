@@ -1,139 +1,108 @@
 <h1 align="center">Hi 👋, I'm Gamal Tolan</h1>
 
-<h3 align="center">.NET Backend Developer | Software Engineer</h3>
+<p align="center">🌿 &nbsp;☕ &nbsp;💻 &nbsp;📚 &nbsp;🌙</p>
+
+<h3 align="center"><i>.NET Backend Developer &nbsp;•&nbsp; 
 
 <p align="center">
-  🌿 &nbsp; ☕ &nbsp; 💻 &nbsp; 📚 &nbsp; 🌙
+  
+  I'm a Computer Science student at the <b>Faculty of Computers and Information, Tanta University</b> 🇪🇬<br>
+  I love turning messy problems into <b>calm, clean, scalable backend systems</b>,<br>
+  built with <b>ASP.NET Core</b> and structured around <b>Clean Architecture</b>, <b>CQRS</b>, and <b>MediatR</b>.<br><br>
+  I believe good code should feel like a tidy, welcoming room:<br>
+  <b>easy to read, easy to test, and easy to grow</b> 🏡
+</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,cpp,py,html,css,bootstrap" />
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,postman,swagger" />
+</div>
+
+<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+<br><br>
+
+- 🔭 I'm currently building **.NET Web APIs** with **Clean Architecture**
+
+- 🏛️ I design with **Clean Architecture**, **CQRS**, and **MediatR**
+
+- 💬 Ask me about **C#, ASP.NET Core, EF Core, SQL Server, and Clean Architecture**
+
+- ⚡ My philosophy: *"Clean code always looks like it was written by someone who cares."*
+
+<br>
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+  <a href="https://www.linkedin.com/in/GamalTolan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" width="40" /></a>
+  &nbsp;
+  <a href="mailto:gamaltolan4@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/-Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" height="40" /></a>
+  &nbsp;
+  <a href="https://github.com/GamalTolan" target="blank"><img align="center" src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" /></a>
 </p>
 
-<p align="center">
-  Building clean, scalable, and maintainable backend systems with <b>ASP.NET Core</b>.
-  <br>
-  Passionate about software architecture, problem-solving, and writing code that lasts.
+<br>
+
+<h3 align="left">Languages and Tools:</h3>
+
+- Languages
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cs,cpp,py" />
+  </a>
 </p>
 
----
-
-## 👨‍💻 About Me
-
-- 🎓 Bachelor's in Computers and Information, Tanta University 🇪🇬
-- 💻 Focused on building backend applications using **C# and ASP.NET Core**.
-- 🏛️ Interested in **Clean Architecture, Onion Architecture, CQRS, and SOLID Principles**.
-- 🚀 Currently building scalable **.NET Web APIs** and exploring backend technologies.
-- 📚 Always learning and improving my software engineering skills.
-- 💬 Feel free to ask me about **C#, ASP.NET Core, EF Core, SQL Server, and Backend Architecture**.
-
-<p align="center">
-  <i>"Clean code always looks like it was written by someone who cares."</i> ✨
-</p>
-
----
-
-## 🛠️ Tech Stack & Tools
-
-### 💻 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,cpp,py" />
-</p>
-
-### ⚙️ Backend Development
-
-<p>
-  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+- Backend (.NET)
+<p align="left">
+  <img src="https://img.shields.io/badge/ASP.NET_Core_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
   <img src="https://img.shields.io/badge/Web_API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
   <img src="https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
   <img src="https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Identity-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MediatR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
   <img src="https://img.shields.io/badge/JWT-FB015B?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MediatR-8B5CF6?style=for-the-badge"/>
 </p>
 
-### 🏗️ Architecture & Design
-
-<p>
-  <img src="https://img.shields.io/badge/Clean_Architecture-9B4F96?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Onion_Architecture-9B4F96?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/CQRS-9B4F96?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SOLID-9B4F96?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Design_Patterns-9B4F96?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Repository_Pattern-9B4F96?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Unit_of_Work-9B4F96?style=for-the-badge"/>
+- Architecture and Design
+<p align="left">
+  <img src="https://img.shields.io/badge/Clean_Architecture-9B4F96?style=for-the-badge&labelColor=1a1b27"/>
+  <img src="https://img.shields.io/badge/CQRS-9B4F96?style=for-the-badge&labelColor=1a1b27"/>
+  <img src="https://img.shields.io/badge/MediatR-9B4F96?style=for-the-badge&labelColor=1a1b27"/>
+  <img src="https://img.shields.io/badge/SOLID-9B4F96?style=for-the-badge&labelColor=1a1b27"/>
+  <img src="https://img.shields.io/badge/Design_Patterns-9B4F96?style=for-the-badge&labelColor=1a1b27"/>
+  <img src="https://img.shields.io/badge/Onion_Architecture-9B4F96?style=for-the-badge&labelColor=1a1b27"/>
+  <img src="https://img.shields.io/badge/N--Tier-9B4F96?style=for-the-badge&labelColor=1a1b27"/>
 </p>
 
-### 🗄️ Databases & Caching
-
-<p>
+- Database
+<p align="left">
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
 </p>
 
-### 💳 Integrations & Services
-
-<p>
-  <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RESTful_APIs-009688?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SMTP-4479A1?style=for-the-badge"/>
+- Frontend
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,bootstrap" />
+  </a>
 </p>
 
-### 🎨 Frontend Fundamentals
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap" />
-</p>
-
-### 🔧 Tools & Workflow
-
-<p>
-  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,postman,swagger" />
-</p>
-
-<p>
+- Tools and Methodologies
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,postman,swagger" />
+  </a>
+  <br>
   <img src="https://img.shields.io/badge/Agile_/_Scrum-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SDLC-0052CC?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SDLC-0052CC?style=for-the-badge&labelColor=1a1b27"/>
 </p>
 
----
+<br/>
 
-## 🚀 Featured Projects
+<h3 align="left">GitHub Stats:</h3>
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=GamalTolan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GamalTolan&layout=compact&theme=tokyonight&hide_border=true" />
+  <br>
+  <img src="https://streak-stats.demolab.com/?user=GamalTolan&theme=tokyonight&hide_border=true" />
+</div>
 
-<p align="center">
-  <a href="https://github.com/GamalTolan/Store">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=GamalTolan&repo=Store&theme=tokyonight&hide_border=true"/>
-  </a>
-</p>
-
----
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/GamalTolan">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:gamaltolan4@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/GamalTolan">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=GamalTolan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GamalTolan&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=GamalTolan&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  🌿 <i>Keep learning. Keep building. Keep growing.</i> 🌙
-</p>
+<br/>
