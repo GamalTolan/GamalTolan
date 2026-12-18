@@ -25,13 +25,9 @@
 
 - 🔭 I'm currently building **.NET Web APIs** with **Clean Architecture**
 
-- 🌱 I'm currently learning **System Design** and **Microservices**
-
 - 🏛️ I design with **Clean Architecture**, **CQRS**, and **MediatR**
 
 - 💬 Ask me about **C#, ASP.NET Core, EF Core, SQL Server, and Clean Architecture**
-
-- 📫 How to reach me **gamaltolan4@gmail.com**
 
 - ⚡ My philosophy: *"Clean code always looks like it was written by someone who cares."*
 
