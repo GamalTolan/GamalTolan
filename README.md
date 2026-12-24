@@ -62,11 +62,8 @@
 
 ---
 
-### GitHub Stats
+<h3 align="left">GitHub Activity</h3>
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=GamalTolan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GamalTolan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-  <br><br>
-  <img src="https://streak-stats.demolab.com/?user=GamalTolan&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=GamalTolan&theme=github-compact&hide_border=true&area=true" alt="GitHub Activity Graph" />
 </div>
