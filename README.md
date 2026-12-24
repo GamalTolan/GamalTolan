@@ -31,19 +31,19 @@
 
 ---
 
-### Connect with me
+<h3 align="left">Connect with me</h3>
 
 <p align="left">
   <a href="https://www.linkedin.com/in/GamalTolan" target="_blank" rel="noopener noreferrer">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" width="40" />
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="40" valign="middle" />
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
   <a href="mailto:gamaltolan4@gmail.com" target="_blank" rel="noopener noreferrer">
-    <img align="center" src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" width="40" height="40" />
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" height="40" valign="middle" />
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
   <a href="https://github.com/GamalTolan" target="_blank" rel="noopener noreferrer">
-    <img align="center" src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" />
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="40" valign="middle" />
   </a>
 </p>
 
