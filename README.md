@@ -91,8 +91,6 @@
     <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,postman,swagger" />
   </a>
   <br>
-  <img src="https://img.shields.io/badge/Agile_/_Scrum-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SDLC-0052CC?style=for-the-badge&labelColor=1a1b27"/>
 </p>
 
 <br/>
