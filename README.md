@@ -31,9 +31,9 @@
 
 ---
 
-<h3 align="left">Connect with me</h3>
+<h3 align="center">Connect with me</h3>
 
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/GamalTolan" target="_blank" rel="noopener noreferrer">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="40" valign="middle" />
   </a>
@@ -62,8 +62,38 @@
 
 ---
 
-<h3 align="left">GitHub Activity</h3>
+### How I Structure a Request
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=GamalTolan&theme=github-compact&hide_border=true&area=true" alt="GitHub Activity Graph" />
-</div>
+```mermaid
+flowchart LR
+  A[Client / Swagger] --> B[ASP.NET Core API]
+  B --> C[MediatR Pipeline]
+  C --> D[CQRS Handler]
+  D --> E[(SQL Server / EF Core)]
+  C -.-> F[SignalR Events]
+```
+
+### Backend Standards I Care About
+
+- **Boundaries first:** Keep domain rules independent of EF Core, controllers, and transport concerns.
+- **Predictable data access:** Explicit projections, cancellation support, and clean indexing in SQL Server.
+- **Observable failures:** Consistent error contracts, validation pipelines, and auth checks at the edge.
+
+### Trade-Offs I Think About
+
+| Decision | Default Choice | When I Reconsider |
+| :--- | :--- | :--- |
+| **CQRS + MediatR** | Medium/large write-heavy domains | Simple CRUD apps where indirection adds noise |
+| **SignalR** | Live notifications & updates | Low-frequency polling or strict stateless edges |
+
+### Currently Exploring
+
+- **Distributed reliability:** Outbox pattern, idempotency keys, and background workers
+- **Testing depth:** Integration testing APIs and database migrations cleanly
+- **Performance:** Query profiling, caching strategies, and payload shaping
+
+---
+
+### Open To
+
+Backend engineering roles, internships, and technical discussions around **C#**, **ASP.NET Core**, **Clean Architecture**, and **SQL Server**.
